@@ -1,0 +1,40 @@
+---
+title: "이번 주 AI 에이전트 트렌드 — 2026-12-08"
+date: 2026-12-08 09:04:24 +0900
+categories: [Trending]
+tags: [AI에이전트, 트렌드, 제미나이, 코딩에이전트, ClaudeCode]
+---
+
+이번 주(12-01~12-07) 국내는 **제미나이와 Claude Code의 사용법 정리, 그리고 코딩 에이전트를 안쪽에서 뜯어보는 영상**이 위쪽에 모였다. 1위는 클로드에는 없는 제미나이 기능만 모은 지도이고, 3위는 11월 17일 한국에서 무료로 열린 제미나이 태스크 가이드다. 4위와 5위는 같은 채널(코드깎는노인)의 Codex 내부 구조 해설과 멀티 에이전트 터미널 herdr 소개다. 해외는 주간 뉴스 두 편(Matthew Berman, AI Explained)과 Latent Space 인터뷰 셋이다. 조회수는 12-08 오전 기준이고, 날짜는 수집 목록(UTC) 기준이라 유튜브 페이지 표기와 하루 차이 나는 영상이 있다. 영상 소개는 모두 설명란 전문과 챕터(목차)를 열어 확인한 내용만 적었고, 영상 안의 주장이 사실인지까지는 검증하지 않았다. 지난주 글은 [여기]({% post_url 2026/2026-11-30-trending-weekly-1130 %})다.
+
+### 국내: 제미나이 정리 둘, 코딩 에이전트 해부 둘
+
+- [모든 제미나이 사용법 종결편 \| 클로드엔 없는 것 위주로, 지도 한 장에](https://youtu.be/ZMJbQuZiIeg)(혼잡스, 12-01, 약 7.9만 회): 국내 1위다. 설명란에 따르면 일은 클로드로 하다가 서브로 쓰던 제미나이에 빠지게 된 이유를, 예전 클로드 종결편과 같은 지도 틀에 "클로드로는 안 되는 것, 제미나이에서만 되는 것" 위주로 담았다. 새 기능은 구글 공식 페이지와 블로그에서 날짜와 요금제를 확인한 것만 넣었다고 밝힌다(2026년 11월 기준). 챕터는 "찾고 정리하기 (딥 리서치 무료 · 노트북 음성 개요)"(1:44), "만들기 (캔버스 · 나노 바나나 · 옴니 · 베오)"(3:02), "맡기기 (11/17 태스크 한국 무료)"(5:28), "나만의 제미나이 (젬 → 스킬 · 기록 설정)"(6:47), "제미나이에 빠진 이유 6가지 · 아직 약한 점 3"(8:58) 등 11개다. 설명란에는 출처 링크 대신 본인 쇼츠 에디터 판매와 자료실 링크가 있다.
+- [카파시와 클로드 코드 창시자가 공개한 실전 AI 세팅 10가지 완벽 정리](https://youtu.be/wIQ2or3Lh4s)(AI학과 민둥이 \| 요즘 AI 사용법, 12-02, 약 4.2만 회): Andrej Karpathy와 Boris Cherny가 공개한 활용법을 중심으로 Claude Code 스킬과 기능 10가지를 챕터 하나씩 다룬다. Playground(0:46), HTML Plan(1:47), Karpathy Guidelines(2:48), AutoResearch(4:15), Loop(5:37), Schedule(6:25), Batch(7:12), Simplify(7:58), Checkup(8:54), Insights(9:59) 순이다. 설명란에 Playground 플러그인 페이지, [Karpathy Guidelines 저장소](https://github.com/multica-ai/andrej-karpathy-skills), AutoResearch 저장소 두 개(카파시 원본 포함) 링크가 있고, 설치 명령과 프롬프트는 고정 댓글의 노션에 있다고 적혀 있다.
+- [컴퓨터를 꺼도 AI 비서가 나 대신 24시간 일한다? 제미나이 태스크 무료 공개 완벽 가이드](https://youtu.be/yyFv8kC93hg)(문외인 Layperson, 12-02, 약 2.9만 회): 설명란에 따르면 구글이 유료 구독자만 쓰던 제미나이 태스크를 11월 17일 한국을 포함한 6개국에 무료로 열었고, 새 모델 제미나이 4 하이드로젠과 함께 풀리면서 무료 계정에서도 메일 정리, 뉴스 요약, 가격 알림, 자료 조사를 맡기고 기기를 꺼도 클라우드에서 작업을 이어 간다. 5분 42초 영상이고 챕터는 "유료와 무료의 차이: 일정과 한도"(2:18), "태스크·일정·스킬 3가지 개념 정리"(3:34), "버튼이 안 보일 때와 아직 안 되는 기능"(4:00) 등 7개다. 출처로 구글 블로그(한국어·영문), 도움말 문서 3개, 출시 노트 링크를 달았다. 1위 영상의 "맡기기" 챕터와 같은 기능이다.
+- [코딩 에이전트 작동 원리 완전 해부, Codex AI는 어떻게 코딩을 잘 할 수 있었을까?](https://youtu.be/AsvlDbocZVE)(코드깎는노인, 12-03, 약 2.1만 회): 소스가 공개된 OpenAI Codex를 직접 들여다보며, 요청 한 줄이 "다 고쳤습니다"가 되기까지 모델과 프로그램 사이에 무슨 일이 일어나는지 따라간다. 29분짜리이고 챕터가 질문 여섯 개로 되어 있다. "AI는 컴퓨터에게 일을 어떻게 시킬까?"(2:14), "쪽지는 몇 번이나 오가고, 언제 멈출까?"(7:36), "AI는 일을 시작하기 전에 무엇을 받을까?"(10:39), "어떤 도구로 코드를 읽고 고칠까?"(13:57), "위험한 명령은 누가 막을까?"(18:08), "쪽지 뭉치가 너무 두꺼워지면?"(22:39)이다. 설명란에 Codex 저장소 링크는 없다.
+- [바이브코딩, 아직도 이거 없이 하세요? \| 멀티 에이전트 필수 도구 herdr](https://youtu.be/ackg54pES1E)(코드깎는노인, 12-01, 약 2만 회): Claude Code나 Codex를 여러 개 돌릴 때 다른 창에서 대답을 기다리는 에이전트를 놓치는 문제를, 무료 오픈소스 터미널 도구 herdr로 푸는 법을 다룬다. 챕터는 "herdr는 어떻게 설치할까?"(1:12), "화면은 어떻게 나눌까?"(5:16), "에이전트가 나를 부르면 어떻게 알 수 있을까?"(8:18), "터미널을 닫아도 정말 계속 돌아갈까?"(13:16) 등 7개다. 설명란에 herdr 저장소나 공식 사이트 링크는 없다.
+
+2위와 4위는 방향이 반대다. 2위는 Claude Code에 붙일 스킬과 기능 목록이고, 4위는 그런 기능이 돌아가는 바탕, 곧 에이전트가 모델에게 도구를 주고 대화를 몇 번 주고받고 언제 멈추는지를 소스로 보여 준다. 스킬을 고르기 전에 4위를 먼저 보면 각 스킬이 어디에 끼어드는지 보기 쉽다. 1위와 3위는 같은 제미나이 태스크를 다루니, 3위가 단 공식 도움말 링크를 같이 보면 된다.
+
+### 해외: 주간 뉴스 둘과 Latent Space 인터뷰 셋
+
+- [AI News: One of the Wildest Weeks of the Year](https://youtu.be/nWHyXioJVzQ)(Matthew Berman, 12-05, 약 11.8만 회): 국내·해외 목록 10개 중 조회수가 가장 높다. 챕터가 16개로, 오픈 모델 소식("Qwen4-35B-A3B on a local computer" 0:19, "Amazon Ergo: a trillion-parameter open model" 2:42, "MiniMax M4: benchmarks and pricing" 5:26, "NVIDIA previews Nemotron 4 Super" 9:17)과 개발 속도 논쟁("Dario Amodei on slowing frontier AI development" 11:05, "Dwarkesh Patel’s 90-day public release proposal" 12:52)이 중심이다. 뒤쪽에 "Developers report problems using Claude for AI research"(18:18), "Anthropic responds to developers"(20:54), "Cursor becomes Grok Build"(21:35)가 있다. 설명란 첫 줄이 Firecrawl 무료 크레딧 링크이고, 9:53 챕터 "Firecrawl Alexandria"가 그 광고 구간으로 보인다. 설명란에 뉴스 출처 링크는 없다.
+- [Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer](https://youtu.be/wyM8cSv85hk)(Latent Space, 12-04, 약 7.5만 회): AI Engineer CODE에서 녹화했다. 설명란에 따르면 자기 컴퓨터를 가진 상시 에이전트였던 Grok Bot이 Slack, 앱, 회의를 오가는 팀원이 되기까지를 다룬다. 다루는 항목에 "한 달 동안 PR 11,000개가 실제로 무엇을 배포했나", "스킬은 실행 전에 요청받은 일을 다시 말해야 하는 이유", "블라인드 비교와 다른 모델 계열로 스킬을 채점하는 법", "모델이 좋아져도 하네스가 계속 맡는 일"이 있다. 챕터에 "11,000 pull requests and the revert rate"(15:29), "Optimizing skills with SkillOpt"(24:22), "Two bots and one pull request"(34:27)가 있다. Jira by Atlassian 협찬이다.
+- [The NSA Steps In, as US Govt Grasps Seriousness of AI](https://youtu.be/S402tNrNeg4)(AI Explained, 12-07, 약 6.2만 회): 설명란 첫 문장이 "프런티어 모델이 이제 NSA 재량으로 멈춰지고 있다"이고, Anthropic의 제안, Dario Amodei의 새 에세이(We Must Pace the Frontier, Part 2), OpenAI의 움직임, The Information 보도를 묶었다. 챕터는 "A cap on superintelligence?"(3:54), "can perplexity be gamed?"(10:04), "No wall"(12:19), "Four Models of Threat"(19:48) 등 6개다. 설명란에 출처 링크가 20개 넘게 있다. Axios("The NSA's secret scramble to slow down AI")와 Reuters("US NSA weighing restrictions on AI-powered cryptography work") 기사, OpenAI와 Anthropic의 원문 글, 관련 X 게시물들이다. 제목과 첫 문장의 주장은 이 글에서 따로 확인하지 않았다.
+- [How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero](https://youtu.be/RxhG9QCs7bI)(Latent Space, 12-01, 약 9.5천 회): Gemini 4가 실제 엔지니어링 일을 어떻게 배우는지를 Google DeepMind 두 사람에게 묻는다. 설명란에 Carbon과 Hydrogen 중 어떤 일에 어떤 모델을 쓰는지, 맞는 패치도 병합 가능성 시험에서 떨어질 수 있는 이유, 사내 Antigravity 사용자 10만 명 이상이 후학습에 주는 영향, TPU 공동 설계가 있다. 녹화 뒤에 Gemini 4 Neon이 나와서, 진행자 소개에 그 Blender 데모를 붙였다고 적혀 있다. Jira by Atlassian 협찬이다.
+- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](https://youtu.be/w-qJVSKI0zk)(Latent Space, 12-06, 약 8.3천 회): alphaXiv 팀이 고른 2026년 논문 Top 100을 1시간 28분 동안 훑는다. 설명란에 따르면 다섯 명에게 올해의 논문 하나씩을 물었더니 답이 넷이었고, 두 사람이 고른 것이 모델이 코드를 써서 자기 입력을 검색하는 [Recursive Language Models](https://arxiv.org/abs/2512.24601)다. 챕터는 에이전트, 추론과 자기 증류, 커널 에이전트, 루프 트랜스포머, 오픈 모델(DeepSeek-V4.1-Flash, Xiaomi MiMo-V2.6), 해석 가능성, 로보틱스 순이다. 정리한 목록은 [2026 Paper Index](https://lspapers.netlify.app/)에 있다.
+
+해외 1위와 3위는 같은 주의 같은 이야기, 곧 프런티어 개발 속도를 늦추자는 Dario Amodei의 글과 그 반응을 다룬다. 1위는 여러 소식 중 한 꼭지로, 3위는 영상 전체로 다루고 3위만 출처를 설명란에 다 달았다. 2위의 "스킬은 실행 전에 요청을 다시 말하게 한다"는 이야기는 국내 2위의 스킬 목록과 같이 보면 좋다. 스킬을 고르는 것만큼 스킬을 채점하는 법(블라인드 비교, 다른 모델로 채점)도 중요하다는 얘기라서다.
+
+### Laya가 고른 단독 포스트감 (실험)
+
+[지난주 글]({% post_url 2026/2026-11-30-trending-weekly-1130 %})에서 다시 학습한 Laya 선별기(laya-decision-model, 시험 영상 기준 AUROC 0.924)를 그대로 썼다. 화이트리스트 채널의 이번 주 영상 61개(쇼츠 제외, 키워드 필터 없음)를 점수 순으로 매긴 상위 5개이고, 조회수는 12-08 오전 기준이다.
+
+1. [[시즌 4] 새로운 에이전트 터미널, 렉스(Rex) 설치 및 세팅 가이드](https://youtu.be/MDds0k-EdKI) — 편집자P (12-04, 약 7천 회). 설명란에 따르면 Ghostty를 만든 사람이 세운 회사(슈퍼로지컬)의 새 터미널 Rex를 한 달 넘게 베타로 써 보고, 정식 출시에 맞춰 원격 SSH와 Tailscale 설정까지 초보자 눈높이로 설명한다. 챕터는 없다. 설명란에는 본인 책, 오픈카톡방, 영상에 나온 Typeless의 추천 링크("저에게 도움이 됩니다")가 있고 Rex 자체의 링크는 없다. 국내 5위 herdr와 같은 "에이전트를 여러 개 돌리는 터미널" 이야기다
+2. [앤트로픽이 스타트업 1,000개를 죽였습니다 (Claude Apps 총정리)](https://youtu.be/AgWKxVedbp8) — Jay Choi \| 인디해커 라이프 (12-01, 약 20.6만 회). 설명란에 따르면 Claude로 만든 결과물을 맥과 윈도우에 진짜 앱으로 설치하는 Claude Apps를 정리했다. 챕터는 "Claude Apps?"(0:53), "첫 번째 앱 (번역 앱)"(1:55), "권한"(2:41), "두 번째 앱 (편집 앱)"(3:39), "주의할 점"(5:39)이다. 이 글의 13개 영상 중 조회수가 가장 높지만, 키워드로 모은 국내 목록에는 들지 않았다. 설명란에 공식 문서 링크는 없다
+3. [클로드 한도가 빨리 닳는 진짜 이유, 설정 한 줄로 토큰 78% 줄였습니다](https://youtu.be/65TTOLYFYh8) — Jay Choi \| 인디해커 라이프 (12-05, 약 1.7만 회). Claude Code의 Code Mode를 다룬다. 설명란에 같은 일을 시켰더니 51만 토큰이 11만 토큰으로 줄었다고 적혀 있고, 제목의 78%는 이 두 숫자의 차이다(직접 재 보지는 않았다). 챕터에 "시작은 Cloudflare"(2:51), "직접 비교"(4:01), "언제 켤까"(5:01)가 있다. 지난주 Laya 1위였던 김플립의 Code Mode 영상과 같은 기능이고, 이번 영상도 설명란에 공식 문서 링크는 없다
+4. [카파시와 클로드 코드 창시자가 공개한 실전 AI 세팅 10가지 완벽 정리](https://youtu.be/wIQ2or3Lh4s) — AI학과 민둥이 \| 요즘 AI 사용법 (12-02, 약 4.2만 회). 위 국내 2위와 같은 영상이다
+5. [코딩 에이전트 작동 원리 완전 해부, Codex AI는 어떻게 코딩을 잘 할 수 있었을까?](https://youtu.be/AsvlDbocZVE) — 코드깎는노인 (12-03, 약 2.1만 회). 위 국내 4위와 같은 영상이다
+
+5개 모두 에이전트 도구 이야기이고, 그중 셋(Rex, Claude Apps, Code Mode)이 이번 주 새로 나온 기능이다. 다만 셋 다 설명란에 공식 링크가 없어서, 단독 포스트로 쓰려면 원문을 따로 찾아 대조해야 한다. 후보 61개 중 설명란에 유료 광고·협찬 문구가 있는 영상은 6개였는데, 모두 상위 5위 밖이라 광고 규칙으로 뺀 영상은 없다.
